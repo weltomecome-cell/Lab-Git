@@ -14,6 +14,6 @@ int main() {
     double y = 2;
     double z = 2.5;
     double* a[] = { &x, &y, &z };
-    cout << "sum: " << sum(a, 3); // 5.5
+    cout << sum(a, 3); // 5.5
     return 0;
 }
