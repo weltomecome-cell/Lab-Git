@@ -1,9 +1,9 @@
 ﻿#include <iostream>
 using namespace std;
 void inputData(double& a, double& b, double& h, int& n) {
-    cout << "Введіть початок діапазону (a): ";
+    cout << "Введіть початок діапазону: ";
     cin >> a;
-    cout << "Введіть кінець діапазону (b): ";
+    cout << "Введіть кінець діапазону: ";
     cin >> b;
     cout << "Введіть крок (h): ";
     cin >> h;
